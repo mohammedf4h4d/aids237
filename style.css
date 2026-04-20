@@ -1,0 +1,86 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #2c3e50;
+    text-transform: uppercase;
+}
+
+ul {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    list-style-type: none;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #2ecc71;
+}
+.members-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0;
+}
+{
+    display: inline-block;
+    background-color: #3498db; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+}
+
+
+a:hover {
+    background-color: #2ecc71; 
+    color: white;
+}
+
+button[type="submit"] {
+    background-color: #3498db; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%; 
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+
+button[type="submit"], .login-btn {
+    background-color: #008CBA; 
+    color: white;              
+    padding: 12px 24px;      
+    border: none;            
+    border-radius: 5px;       
+    cursor: pointer;       
+    font-size: 16px;           
+    font-weight: bold;
+    width: 100%;               
+    margin-top: 10px;
+    transition: bbackground: ;ackground-color 0.3s;
+button[type="submit"]:hover {
+    background-color: #005f7a; 
+}
